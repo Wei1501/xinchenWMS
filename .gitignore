@@ -1,0 +1,23 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Backend
+**/target/
+**/logs/
+
+# Frontend
+node_modules/
+dist/
+.cache/
+
+# Local configuration and secrets
+.env.local
+.env.*.local
+application-*-local.yml
+*.local.yml
+
+# OS
+.DS_Store
+Thumbs.db
